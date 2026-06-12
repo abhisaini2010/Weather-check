@@ -1,0 +1,1 @@
+Get your API Key from Open weather and then replace that key with YOUR_API_KEY_HERE
